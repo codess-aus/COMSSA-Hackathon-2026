@@ -1,355 +1,193 @@
-CCoomSSSSA
-HACKATHON
-CASCADE
+# CCoomSSSSA Hackathon
 
+# Problem Statement
 
+## Contents
 
+- [99 AR](#99-ar)
+- [Domain 1: Orbital](#domain-1-orbital)
+  - [Challenge I: Junk Jam](#challenge-i-junk-jam)
+  - [Challenge II: Thread the Needle](#challenge-ii-thread-the-needle)
+- [Domain 2: Subsidence](#domain-2-subsidence)
+  - [Challenge: Sink City](#challenge-sink-city)
+- [Domain 3: Biosecurity](#domain-3-biosecurity)
+  - [Challenge I: Resist Resistance](#challenge-i-resist-resistance)
+  - [Challenge II: Clean Bite](#challenge-ii-clean-bite)
+- [People and the Future](#people-and-the-future)
+- [Final Advice](#final-advice)
+- [Domain Resources](#domain-resources)
 
+## 99 AR
 
+In 99 years after Rebuild (2199), the promise of renewal has given way to crisis.
 
+Unprecedented growth and unchecked expansion have produced hyper-optimised systems that cause more harm than good. Society and future generations now bear the environmental and existential costs of:
 
+- Unchecked industrialisation
+- Resource exploitation
+- Reckless technological expansion
+- Decades of negligence
+- Systemic short-termism
 
+These risks have compounded over time and now threaten the stability of civilisation itself.
 
+The Doomsday Clock, maintained by the Bulletin of the Atomic Scientists, symbolically represents how close humanity is to global catastrophe. Midnight represents catastrophe. The clock currently stands at seven seconds to midnight, the closest it has ever been.
 
+Even at the edge of midnight, the future is not yet written. Mitigating catastrophic risks is an urgent priority. Humanity must confront these threats, safeguard what remains, and create a future worth sustaining.
 
+## Domain 1: Orbital
 
-P R O B L E M	S T A T E M E N T
- 
-C O N T E N T S
-99 AR	1
-Domain 1:	Orbital	2
-Challenge I	-	Junk Jam	3
-Challenge II -	Thread the Needle	3
-Domain 2: Subsidence	4
-Challenge I	-	Sink City	5
-Domain 3: Biosecurity	6
-Challenge I	-	Resist Resistance	7
-Challenge II	-	Clean Bite	7
-People and Future	8
-Advice	9
-Resources and Additional Info	10
- 
-9 9  A R
+For decades, humanity has launched an unprecedented number of satellites to meet growing demands for communications, monitoring, and intelligence.
 
-99 years After Rebuild (AR), year 2199 - the promise of renewal has given way to crisis. Unprecedented growth and unchecked expansion has led to hyper-optimised systems causing more harm than good. Society and future generations now pay the environmental and existential costs of unchecked industrialisation, resource exploitation and reckless technological expansion. Decades of negligence and systemic short-termism have compounded these risks, threatening the stability of civilisation itself.
+Decommissioned satellites are either deorbited or moved to designated graveyard orbits. However, disposal efforts cannot keep pace with the growing number of objects in orbit. Collisions can trigger the Kessler effect, in which debris strikes satellites and creates additional debris.
 
-The Doomsday Clock, a symbolic timepiece kept by the Bulletin of the Atomic Scientists, warns the public how close humanity is to global catastrophe — represented by midnight. It now stands at 7 seconds to midnight, the closest it has ever been.
+The International Space Organisation (ISO) tracks approximately 500,000 orbital objects. Millions more remain undetected because they are small and travel at high speeds. This debris threatens the satellite infrastructure that humanity relies on, including vital communications and monitoring services.
 
-Even at the edge of midnight, the future is not yet written. Clock mitigation is of utmost priority and the world now must confront these global catastrophic risks, with the objective to safeguard what remains and pave the way for a future worth sustaining.
+You are working with the ISO in New York City to address this crisis.
 
+### Challenge I: Junk Jam
 
+More than 100,000 active satellites operate among the debris, mostly in low Earth orbit.
 
+Once satellites are in orbit, upgrades must be carried out in space, and replacement missions are slow. Most debris fragments are difficult to track, so collision avoidance alone is insufficient. Large, inactive satellites also drift nearby, while destroying or breaking one apart would create more debris.
 
+**Task:** Design a solution that reduces the number of satellites that are destroyed or vulnerable to debris. Assume that your hardware can be delivered into orbit.
 
+**Resource:** The `satellites.csv` dataset is described in [Domain 1: Orbital](#domain-1-orbital).
 
+### Challenge II: Thread the Needle
 
+A crucial scout rover mission must launch to map Titan's surface. Before it can begin, the spacecraft must navigate the existing debris.
 
+Fragments occupy the same orbits as active satellites, making collision-free launch windows rare and brief. Every manoeuvre burns costly fuel, and even a tiny fragment can destroy an unprotected spacecraft.
 
+**Task:** Launch and navigate an intact spacecraft to its destination without leaving additional debris behind. New fragments may appear without warning, so account for uncertainty in your plan.
 
+**Resource:** The orbital cross-section diagram and `satellites.csv` dataset are described in [Domain Resources](#domain-resources).
 
+## Domain 2: Subsidence
 
+Jakarta, Indonesia, has struggled to keep pace with its rapidly growing population. The increasingly vertical megacity now houses 53 million people.
 
+Decades of groundwater extraction to meet the city's water demands have depleted its aquifers. This has accelerated land subsidence and destabilised the ground beneath the city's infrastructure.
 
+North Jakarta has sunk between 6 and 8 metres over the past decade. Coastal districts are therefore increasingly exposed to rising tides and flooding. Without reliable forecasts of where or when further subsidence will occur, urban planning cannot keep pace with the changing ground conditions.
 
+Coastal sub-districts flood during every high tide. The city's coastal defences are nearing their structural limits because seawalls sink alongside the land they protect. Rising waters increasingly threaten critical infrastructure, power stations, and flood pumps that are vital to the city's survival.
 
-1
- 
-D O M A I N  I :  O R B I T A L
+### Challenge: Sink City
 
-For decades, humanity launched an unprecedented number of satellites to meet the intensifying needs of communications, monitoring and intelligence.
+Replenishing aquifers alone cannot restore land to its original elevation. The weight of the city continues to compress the ground and accelerate subsidence. No alternative to groundwater extraction has been implemented, and many residents still depend on groundwater as their primary water supply.
 
-Decommissioned satellites are either deorbited or moved to designated graveyard orbits. Despite these disposal efforts, the sheer volume of objects in orbit continues to accumulate, threatening to trigger the Kessler effect – where collisions generate further debris that may hit and damage operational satellites.
+**Task:** Design a solution that enables Jakarta to withstand or adapt to ongoing, long-term land subsidence, with a primary focus on protecting the population and critical infrastructure.
 
-The International Space Organisation (ISO) tracks ~500,000 orbital objects, while millions more remain undetected due to their small size and high orbital speeds. This debris threatens the satellite infrastructure humanity depends on, putting vital communications, monitoring, and other essential services at risk.
+Your solution must account for Jakarta's continued reliance on groundwater and ensure that mitigation efforts do not reduce access to essential water supplies.
 
-You are working with the ISO, based in New York City, to tackle this crisis.
+## Domain 3: Biosecurity
 
+Hyderabad, India, now houses 40 million people and has become one of the world's largest pharmaceutical manufacturing hubs.
 
+Rapid expansion has contributed to an escalating antimicrobial resistance (AMR) crisis. Pharmaceutical production generates large volumes of industrial wastewater containing residual antibiotics. When discharged into regional waterways, these residues encourage the emergence and spread of antibiotic-resistant bacteria, often called superbugs.
 
+As AMR escalates, conventional antibiotics are becoming less effective. Common bacterial infections that were once treatable can now become fatal. Seven out of ten common bacterial infections in Hyderabad are currently resistant to first-line antibiotics.
 
+Hyderabad remains vital to the global supply of essential medicines. Disrupting pharmaceutical production is not viable, so the region must contain the AMR crisis without compromising its medicine supply.
 
+### Challenge I: Resist Resistance
 
-
-
-
-
-
-
-
-
-
-
-2
- 
- 
-Challenge I: Junk Jam
-
- 
-More than 100,000 satellites still work among the debris, mostly in low Earth orbit.
-
-Already in orbit, upgrades must be in space, and replacing one is slow. Most fragments are difficult to track, so collision avoidance alone fails. Large dead satellites drift nearby, and breaking one creates more debris.
- 
-Design a solution that reduces the number of satellites that are destroyed or vulnerable to debris. Assume your hardware arrives in orbit.
- 
-SEE SATILLITES CSV ON PAGE 10
-Challenge II: Threading the Needle
-
- 
-A crucial scout rover mission must launch to map Titan's surface. First, it has to navigate through the existing debris.
-
-Fragments crowd the same orbits as live satellites, so collision-free launch windows are rare and brief. Every dodge burns costly fuel, and even a tiny fragment will destroy an unprotected craft.
- 
-Your task is to launch and navigate an intact spacecraft without leaving more debris behind.  New  fragments  often
-appear  without  warning,  so  plan
-for uncertainty.
- 
-SEE DIAGRAM AND SATELLITES CSV ON PAGE 10
-
-
-3
- 
-D O M A I N I I : S U B S I D E N C E
-
-Jakarta, Indonesia, has struggled to keep pace with its rapidly growing population, now housing 53 million people in an increasingly vertical megacity. Decades of groundwater extraction to meet the city's demands have depleted its aquifers, accelerating land subsidence and destabilising the ground beneath its expanding infrastructure.
-
-North Jakarta has sunk 6-8 meters over the past decade, leaving coastal districts increasingly exposed to rising tides and flooding. With no reliable means of predicting where or when further subsidence will occur, urban planning struggles to keep pace with the city's changing ground conditions.
-
-Coastal sub-districts now flood with every high tide. The city's coastal defences are nearing their structural limits, as seawalls sink alongside the land they protect. Critical infrastructure, power stations and flood pumps, vital to the city's survival, are increasingly threatened by rising waters.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-4
- 
- 
-
-Challenge: Sink City
-
-Replenishing the aquifers alone cannot restore land to its original elevation, while the weight of the city is relentlessly pressuring the land further accelerating subsidence. No alternative to groundwater extraction has been implemented, and many residents still rely on it as their main water supply.
-
-Your task is to design a solution that enables Jakarta to withstand or adapt to ongoing long-term land subsidence, primarily focused on the protection of its population and critical infrastructure.
-
-Your solution must account for the city's continued reliance on groundwater, ensuring that mitigation efforts do not compromise access to essential water supply.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-5
- 
-D O M A I N  I I I :  B I O S E C U R I T Y
-
-Hyderabad, India, now housing 40 million people, has grown into one of the world's largest pharmaceutical manufacturing hubs. However, this rapid expansion has fueled an escalating antimicrobial resistance (AMR) crisis.
-
-The surge in pharmaceutical production has generated massive volumes of industrial wastewater containing residual antibiotics. When discharged into regional waterways, these residues create conditions that favour the emergence and proliferation of antibiotic-resistant bacteria, commonly known as superbugs.
-
-As AMR escalates, conventional antibiotics are increasingly losing their effectiveness, turning once-treatable infections into potentially fatal threats. Currently, 7 in 10 common bacterial infections are resistant to first-line antibiotics.
-
-Yet, Hyderabad remains vital to the global supply of essential medicines. Disrupting pharmaceutical production is untenable, leaving the region struggling to contain it’s AMR crisis without compromising its pharmaceutical supply.
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-IMG: TOM CRAIG
-
-6
- 
- 
-Challenge I: Resist Resistance
-
- 
 Pharmaceutical manufacturing waste remains a significant source of antibiotic pollution.
 
-Effectively removing antibiotic residues from large volumes of industrial wastewater requires substantial	infrastructure, energy and resources.
- 
-Furthermore, some treatment processes	generate contaminated by-products that create  additional  disposal  and
-environmental challenges.
+Removing antibiotic residues from large volumes of industrial wastewater requires substantial infrastructure, energy, and resources. In addition, some treatment processes generate contaminated by-products that create further disposal and environmental challenges.
 
-Your task is to develop a solution that tackles pharmaceutical manufacturing waste and reduces its contribution to the AMR, without disrupting the production of medicine.
- 
+**Task:** Develop a solution that addresses pharmaceutical manufacturing waste and reduces its contribution to AMR without disrupting medicine production.
 
-Challenge II: Clean Bite
+### Challenge II: Clean Bite
 
- 
-Drug-resistant bacteria has spread into agricultural soils, irrigation systems and aquaculture environments.
+Drug-resistant bacteria have spread into agricultural soils, irrigation systems, and aquaculture environments.
 
-These bacteria have entered the food supply through contaminated produce and seafood, exposing consumers to food-borne illnesses   and	increased vulnerability to infections.
- 
-This threatens both public health and Hyderabad’s long-term food security.
+These bacteria can enter the food supply through contaminated produce and seafood, exposing consumers to food-borne illnesses and increasing vulnerability to infection. The contamination threatens both public health and Hyderabad's long-term food security.
 
-Your task is to develop a solution that safeguards Hyderabad’s food supply, amid existing long-term contamination.
- 
+**Task:** Develop a solution that safeguards Hyderabad's food supply despite existing long-term contamination.
 
+## People and the Future
 
+When developing your solution, consider both people and future generations. Your solution should address the whole system and remain effective over the long term.
 
-IMG: HIROO ISONO
+### People
 
-7
- 
-P E O P L E  A N D  F U T U R E
+Evaluate the impact of your solution on individuals and communities. Consider:
 
+- Fair labour practices
+- Community engagement
+- Local ownership of the solution
+- The needs of residents with limited access to resources
+- Technology that is plausible by 2199 and usable by affected communities
 
-When crafting your solutions to these pressing issues, it is important to consider the people and the future to ensure your solutions are wholistic, taking into consideration all factors to make your solution more sound and effective:
+Affected residents and local communities should help direct the solution rather than simply receive it.
 
+### Future
 
+Each crisis in this scenario was engineered by systems intended to help humanity but pushed too far. The consequences have been left to future generations.
 
- 
+Design solutions that deliver benefits beyond immediate gains and demonstrate effectiveness 10 or more years from now. Consider long-term consequences for humanity and the environment, ensuring that progress in one area does not come at the expense of another. Take a sustainable and forward-looking approach.
 
+## Final Advice
 
+Focus on **one challenge** from this problem statement.
 
+A comprehensive, well-researched solution to a single, clearly defined problem is more effective than a weak attempt to address several issues.
 
+### Presentation
 
+Your final submission is a **7-minute presentation** to an expert judging panel, followed by **5 minutes of questions**.
 
+The judges will assess solutions using these criteria:
 
-PEOPLE
- 
-Evaluate the impact of your solution on individuals and communities. Think about fair labour practices, community engagement, and let residents and local communities direct the solution rather than just receive it. Your solution must also be technologically realistic: meaning technology that plausibly exists in 99 AR and is usable by the communities it is built for, including those with limited access to resources.
- 
+- Research and contextual background
+- Creativity of the solution
+- Demonstration of feasibility
+- Overall presentation
 
+Present your idea as though you are pitching it to an advisory board. A coded demonstration or designed solution component may be helpful, but implementation is not required. You must convince the judges that your solution is feasible and effective.
 
+Participants have a wide range of technical skills. Judging will prioritise creativity and innovation over technical complexity.
 
- 
+The Hackathon Team can provide support during the event through Discord or in person. Experienced mentors are available in person and online, and personalised workshops may help improve the practical aspects of your solution or presentation.
 
-
-
-
-
-
-
-
-
-FUTURE
- 
-Every crisis in this world was engineered: systems built to help us were pushed too far, leaving their costs to future generations. Design solutions that extend beyond immediate gains, and prove they are effective 10+ years from now. Consider the long-term consequences for both humanity and the world, ensuring progress for one does not come at the expense of the other. Challenges should be taken on with a sustainable and forward-looking approach.
- 
-
-
-
-
-
-
-
-
-
-IMG: HIROYUKI OKI
-
-8
- 
-F I N A L A D V I C E
-It is crucial to focus on just one challenge from the problem statement. While it might be tempting to address multiple issues, a comprehensive and well-researched solution for a single, well defined problem will leave a more significant impact.
-
-Your final submission will involve a short 7-minute presentation to our panel of expert judges, followed by 5 minutes of questions. While the final decision will be left purely to the judges, your solution will be graded on the following metrics: Research/Contextual Background, Creativity of Solution, Demonstration of Feasibility, and Overall Presentation.
-Approach your solution as if you are pitching an idea to an advisory board. While coding a demo or designing parts of the solution can be helpful, no part of your solution needs to be implemented as long as you can convince the panel that it is a feasible and effective solution. We understand that there is a wide range of technical skill levels participating in the Hackathon, so the focus for marking will prioritise creativity and innovation over technical skills.
-
-The Hackathon Team will support you during the event so don’t hesitate to reach out to us on Discord or in person if you have further questions. We recommend taking advantage of the experienced mentors available both in-person and online where possible. The opportunity to book “personalised workshops” over the course of the event may help you upgrade your practical skills and help enhance your solution or presentation.
-
-If you encounter aspects of the scenario that are not clearly outlined in this document, you are allowed (and encouraged) to make reasonable and justified assumptions.
+If an aspect of the scenario is not clearly defined, you may make reasonable assumptions, provided that you explain and justify them.
 
 Good luck!
 
+## Domain Resources
 
+### Domain 1: Orbital
 
+#### Satellites CSV dataset
 
+The `satellites.csv` dataset is not currently included in this repository. It is intended to list every orbit object that can be tracked, including its position, owner, and condition.
 
+Each entry includes:
 
-IMG: FINBARR FALLON
+- Unique object ID
+- Status
+- Owner
+- Purpose
+- Launch year
+- Lifespan
+- Size
+- Mass
 
-9
- 
-D O M A I N R E S O U R C E S
-Domain I: Orbital CSV Data
+Entries describing debris also identify the satellite from which the debris originated and that satellite's original mission.
 
-Satellites.csv	See below for more information on the dataset
+Each object's orbit is described by:
 
-Using the CSV Data
+- **Band:** The orbital band
+- **Altitude:** Height above Earth
+- **Inclination:** Tilt relative to the equator
+- **RAAN:** Right ascension of the ascending node, the location where the orbit crosses the equator heading north
+- **Eccentricity:** How oval the orbit is
+- **True anomaly:** The object's current position along its orbit
 
- 
-This dataset lists every object we can track in orbit, with its position, owner and condition. Some fragments are too small to detect and are not included.
-Each entry lists the object's unique ID, status, owner, purpose, launch year, lifespan, size and mass.
+#### Orbital cross-section diagram
 
-Debris entries also list the satellite they came from and that satellite's original mission.
- 
-Each objects orbit is described by:
-
-Band and altitude (height above Earth) Inclination (tilt relative to the equator)
-Right Ascension of the Ascending Node, or RAAN (where the orbit crosses the equator heading north)
-Eccentricity (how oval the orbit is)
-True anomaly (current position along its path)
- 
-Domain I: Orbital Cross Section (Illustrative)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-10	Datasheets & Info - Domain I: Satellites.csv
+An illustrative orbital cross-section is referenced as a domain resource but is not currently included in this repository.
