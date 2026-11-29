@@ -1,0 +1,51 @@
+site_name: COMSSA | Copilot Showcase
+site_url: https://codess-aus.github.io/COMSSA-Hackathon-2026/
+site_description: Four hackathon ideas for a better tomorrow, created using GitHub Copilot. Explore the HEARTBEAT, AEGIS, Akar and LUMEN websites.
+theme:
+  name: null
+  custom_dir: theme
+plugins: []
+nav:
+  - Showcase: index.md
+extra:
+  solutions:
+    - name: HEARTBEAT
+      number: "01"
+      category: Orbital resilience
+      tagline: Giving orbit an immune system.
+      description: A vision for sensing, protecting and healing an orbit threatened by space debris.
+      url: https://codess-aus.github.io/GHCP-Heartbeat/
+      path: GHCP-Heartbeat
+      image: assets/images/heartbeat.webp
+      alt: Earth at night with a glowing orbital ring and a heartbeat line.
+      accent: mint
+    - name: AEGIS
+      number: "02"
+      category: Biosecurity / Clean industry
+      tagline: Medicine without superbugs.
+      description: A molecular firewall for pharmaceutical wastewater, protecting rivers without stopping medicine production.
+      url: https://codess-aus.github.io/OpenAI-AEGIS/
+      path: OpenAI-AEGIS
+      image: assets/images/aegis.webp
+      alt: AEGIS molecular firewall artwork illustrating the treatment of pharmaceutical wastewater.
+      accent: blue
+    - name: Akar
+      number: "03"
+      category: Urban resilience
+      tagline: A city that refuses to sink.
+      description: A speculative vision for a Jakarta that grows its ground back while keeping essential water flowing.
+      url: https://codess-aus.github.io/MicrosoftCopilot-Akar/
+      path: MicrosoftCopilot-Akar
+      image: assets/images/akar.webp
+      alt: Jakarta's waterfront, seawalls and buildings at dusk in Akar's hero artwork.
+      accent: green
+    - name: LUMEN
+      number: "04"
+      category: Biosecurity / Safer food
+      tagline: Sunlight in. Superbugs out.
+      description: A light-powered, community-owned immune system for Hyderabad's food, from soil to stomach.
+      url: https://codess-aus.github.io/GHCP-Lumen/
+      path: GHCP-Lumen
+      image: assets/images/lumen.webp
+      alt: A steel plate of rice, dal and spinach lit from above, with steam rising.
+      accent: gold

@@ -1,0 +1,42 @@
+COMSSA Hackathon 2026 showcase artwork
+
+These local WebP images are reproduced from the solution repositories under
+their MIT licences. The artwork belongs to its original creator; the portal
+does not claim authorship.
+
+HEARTBEAT: assets/images/heartbeat.webp
+Source: https://github.com/codess-aus/GHCP-Heartbeat/blob/main/docs/img/hero-01.webp
+
+AEGIS: assets/images/aegis.webp
+Source: https://github.com/codess-aus/OpenAI-AEGIS/blob/main/docs/assets/web/aegis-the-molecular-firewall-960.webp
+The AEGIS site uses this artwork as its social/hero image.
+
+Akar: assets/images/akar.webp
+Source: https://github.com/codess-aus/MicrosoftCopilot-Akar/blob/main/docs/assets/scenes/01.webp
+
+LUMEN: assets/images/lumen.webp
+Source: https://github.com/codess-aus/GHCP-Lumen/blob/main/docs/img/plate-dark.webp
+
+The following MIT notice applies to the artwork copied from all four repositories:
+
+MIT License
+
+Copyright (c) 2026 Michelle Mei-Ling Sandford
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
