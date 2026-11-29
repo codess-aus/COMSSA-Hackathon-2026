@@ -9,6 +9,10 @@ support and light/dark/system appearance. System appearance works without
 JavaScript; explicit preferences are saved locally when browser storage permits.
 All images, fonts and scripts are served locally.
 
+The top sharing banner links to https://aka.ms/COMSSA2026 and includes a local
+SVG QR code encoding that exact URL. Its four-module white quiet zone stays
+unchanged in both themes to keep it scannable.
+
 ## Local development
 
 ```bash

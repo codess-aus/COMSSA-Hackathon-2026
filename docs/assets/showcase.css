@@ -47,6 +47,15 @@ button, select { font: inherit; }
 .brand-sub { display: block; margin-top: 3px; font-size: 10px; color: var(--muted); letter-spacing: .15em; text-transform: uppercase; font-weight: 600; }
 .appearance { display: flex; align-items: center; gap: 12px; font-size: 12px; color: var(--muted); }
 .appearance select { min-height: 44px; padding: 8px 30px 8px 12px; border: 1px solid var(--line); border-radius: 24px; background: var(--surface); color: var(--text); cursor: pointer; }
+.share-banner { margin-top: 24px; padding: 18px 24px; border: 1px solid var(--line); border-radius: 16px; background: var(--note); }
+.share-link { display: flex; align-items: center; gap: 24px; width: fit-content; max-width: 100%; text-decoration: none; border-radius: 4px; }
+/* Preserve the QR quiet zone and black-on-white contrast in both themes. */
+.share-link img { display: block; flex: 0 0 132px; width: 132px; height: 132px; background: #fff; forced-color-adjust: none; }
+.share-copy { display: flex; flex-direction: column; gap: 4px; min-width: 0; }
+.share-title { font-size: 12px; color: var(--muted); }
+.share-url { font-size: clamp(17px, 2.5vw, 24px); font-weight: 650; letter-spacing: -.025em; overflow-wrap: anywhere; text-decoration: underline; text-underline-offset: 5px; }
+.share-url > span { display: inline-block; margin-left: 6px; }
+.share-hint { font-size: 12px; color: var(--muted); }
 .intro { display: grid; grid-template-columns: 1fr 260px; gap: 64px; align-items: center; padding: 74px 0 64px; }
 .eyebrow { display: flex; align-items: center; gap: 10px; margin: 0 0 23px; color: var(--accent); font-size: 11px; letter-spacing: .16em; font-weight: 700; text-transform: uppercase; }
 .status-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--note); flex-shrink: 0; }
@@ -104,6 +113,8 @@ h1 em { color: var(--accent); font-weight: 400; }
   .page-shell { padding: 0 22px; }
   .site-header { min-height: 90px; }
   .appearance label { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .share-banner { padding: 16px; }
+  .share-link { gap: 16px; flex-wrap: wrap; }
   .intro { grid-template-columns: 1fr; gap: 28px; padding: 44px 0 36px; }
   h1 { font-size: clamp(46px, 9vw, 64px); }
   .portal-note { display: grid; grid-template-columns: 32px 1fr; gap: 8px 14px; padding: 18px; }
